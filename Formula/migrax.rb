@@ -1,8 +1,8 @@
 class Migrax < Formula
   desc "Database migrations generated from your JPA entities"
   homepage "https://migrax.org/"
-  url "https://github.com/fsmutimeer/migrax/releases/download/v0.17.1/migrax-0.17.1.zip"
-  sha256 "b185b85697ae29c2e85a3b75a5fd2209e5d10b8e3f43880ab5cdd8c9f83a4560"
+  url "https://github.com/fsmutimeer/migrax/releases/download/v0.19.0/migrax-0.19.0.zip"
+  sha256 "1bc8a0514fe1a194e222fed28c3bdfb38423fa4b8eb20f325ff8f1f75c466157"
   license "Apache-2.0"
 
   livecheck do
